@@ -20,6 +20,7 @@ body::after { right: -22vmax; top: 35vh; background: #B9A3F0; }
 @media (prefers-color-scheme: dark) { body::before { background: #1F4E7E; } body::after { background: #3E2F6E; } }
 @media (prefers-reduced-transparency: reduce) { body::before, body::after { display: none; } .glass { background: var(--bg) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; } }
 a { color: var(--accent); }
+img { max-width: 100%; height: auto; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 20px 56px; display: flex; flex-direction: column; gap: 64px; }
 .glass { background: var(--glass); -webkit-backdrop-filter: blur(22px) saturate(160%); backdrop-filter: blur(22px) saturate(160%); border: 1px solid var(--glass-edge); box-shadow: 0 1px 2px rgba(16,24,40,.05), 0 16px 40px rgba(16,24,40,.07); }
 .letter { font-family: 'Marck Script', cursive; font-weight: 400; }
