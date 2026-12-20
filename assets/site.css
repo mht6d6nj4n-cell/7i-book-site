@@ -140,3 +140,30 @@ main { display: flex; flex-direction: column; gap: 64px; }
 .step img { display: block; width: 100%; height: auto; border-radius: 18px; background: #1b1d22; box-shadow: 0 2px 6px rgba(0,0,0,.12), 0 18px 40px rgba(16,24,40,.18); }
 @media (max-width: 720px) { .step, .step:nth-child(even) { grid-template-columns: minmax(0, 1fr); } .step:nth-child(even) figure { order: 0; } .step figure { max-width: 320px; } }
 .block .note { margin: 0; font-size: 15px; color: var(--faint); font-style: italic; }
+
+/* En-tête figé : logo, langues discrètes, menu (bouton sur téléphone, liens en ligne sur ordinateur) */
+html { scroll-padding-top: 84px; }
+.top { position: sticky; top: 8px; z-index: 20; flex-wrap: nowrap; gap: 10px; padding: 8px 10px 8px 16px; border-radius: 22px; }
+.top .brand img { display: block; height: 34px; width: auto; }
+.top .langs { margin-left: auto; padding: 0; border: 0; gap: 0; font-size: 13px; }
+.top .langs a { padding: 6px 7px; color: var(--faint); text-decoration: none; border-radius: 8px; }
+.top .langs a[aria-current="true"] { background: none; color: var(--text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.menu-btn { display: none; width: 44px; height: 44px; border: 0; border-radius: 14px; background: transparent; color: var(--text); cursor: pointer; place-items: center; }
+.menu-btn:hover { background: color-mix(in srgb, var(--text) 8%, transparent); }
+.menu-btn path { transition: transform .2s, opacity .2s; transform-origin: center; }
+.top.open .menu-btn .l1 { transform: translateY(5px) rotate(45deg); }
+.top.open .menu-btn .l2 { opacity: 0; }
+.top.open .menu-btn .l3 { transform: translateY(-5px) rotate(-45deg); }
+.top .menu { padding: 0; background: none; border: 0; box-shadow: none; }
+.toc { top: 92px; max-height: calc(100vh - 108px); }
+@media (prefers-reduced-motion: reduce) { .menu-btn path { transition: none; } }
+@media (max-width: 760px) {
+  .menu-btn { display: grid; }
+  .top .menu { display: none; position: absolute; top: calc(100% + 8px); right: 0; min-width: 220px; flex-direction: column; align-items: stretch; gap: 2px; padding: 8px; border-radius: 20px;
+    background: var(--glass); -webkit-backdrop-filter: blur(22px) saturate(160%); backdrop-filter: blur(22px) saturate(160%); border: 1px solid var(--glass-edge); box-shadow: 0 16px 40px rgba(16,24,40,.25); }
+  .top.open .menu { display: flex; }
+  .top .menu a { padding: 12px 16px; font-size: 17px; }
+}
+/* Lisibilité au-dessus des captures : en-tête et menu plus opaques que le verre ordinaire */
+.top { background: color-mix(in srgb, var(--bg) 82%, transparent); }
+@media (max-width: 760px) { .top .menu { background: color-mix(in srgb, var(--bg) 96%, transparent); } }

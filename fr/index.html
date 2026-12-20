@@ -11,16 +11,20 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marck+Script&amp;display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=d038568d">
+<link rel="stylesheet" href="../assets/site.css?v=1ec38557">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
 <div class="wrap">
-<header class="top">
+<header class="top glass">
   <a class="brand" href="index.html" aria-label="FamilyDNA">
-    <picture><source srcset="../assets/logo-fond-sombre.svg" media="(prefers-color-scheme: dark)"><img src="../assets/logo-fond-clair.svg" alt="FamilyDNA" height="44"></picture>
+    <picture><source srcset="../assets/logo-fond-sombre.svg" media="(prefers-color-scheme: dark)"><img src="../assets/logo-fond-clair.svg" alt="FamilyDNA" height="34"></picture>
   </a>
-  <nav class="menu glass" aria-label="Menu"><a href="index.html" aria-current="page">Accueil</a><a href="idees-cles.html">Guide</a><a href="aide.html">Aide</a><span class="langs" aria-label="Langue"><a href="../fr/index.html" hreflang="fr" lang="fr" aria-current="true">FR</a></span></nav>
+  <span class="langs" aria-label="Langue"><a href="../fr/index.html" hreflang="fr" lang="fr" aria-current="true">FR</a></span>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+  </button>
+  <nav id="menu" class="menu" aria-label="Menu"><a href="index.html" aria-current="page">Accueil</a><a href="idees-cles.html">Guide</a><a href="aide.html">Aide</a></nav>
 </header>
 <main id="contenu">
 <section class="hero">
@@ -89,5 +93,15 @@
   <nav aria-label="Mentions légales"><a href="charte.html">Charte</a><a href="confidentialite.html">Confidentialité</a><a href="mentions-legales.html">Mentions légales</a><a href="aide.html">Aide</a><a href="mailto:help@7i-book.net">help@7i-book.net</a></nav>
 </footer>
 </div>
+<script>
+(() => {
+  const top = document.querySelector('.top'), btn = top.querySelector('.menu-btn');
+  const set = (open) => { top.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', () => set(!top.classList.contains('open')));
+  top.querySelectorAll('.menu a').forEach((a) => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+  document.addEventListener('click', (e) => { if (!top.contains(e.target)) set(false); });
+})();
+</script>
 </body>
 </html>
