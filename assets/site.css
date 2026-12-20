@@ -200,3 +200,6 @@ html { scroll-padding-top: 84px; }
 .foot nav a + a::before { content: "·"; margin: 0 10px; color: var(--faint); display: inline-block; text-decoration: none; }
 /* Sur téléphone, pas de point séparateur (il se retrouverait en début de ligne) : un simple espacement */
 @media (max-width: 600px) { .foot nav { gap: 8px 18px; } .foot nav a + a::before { content: none; } }
+/* Bas de page : presque plus de vide sous la ligne de liens (seulement la zone de sécurité de l'iPhone) */
+.wrap { padding-bottom: calc(14px + env(safe-area-inset-bottom)); }
+.foot { padding-bottom: 0; }
