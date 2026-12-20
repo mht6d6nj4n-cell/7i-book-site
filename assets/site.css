@@ -247,3 +247,10 @@ html { scroll-padding-top: 92px; }
 .toc { top: 100px; max-height: calc(100vh - 116px); }
 /* Chapeau sous le titre d'une page : lisible (était 15 px gris pâle) */
 .content h1 + .meta { font-size: 18px; line-height: 1.55; color: var(--muted); }
+
+/* Page 404 et page racine de secours */
+.notfound { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px; padding: 12vh 0 4vh; }
+.notfound .brand img { height: 44px; width: auto; }
+.notfound h1, .notfound h2 { margin: 0 0 6px; font-size: 24px; }
+.notfound p { margin: 0; }
+.langs-root { font-size: 20px; }
