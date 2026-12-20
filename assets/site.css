@@ -190,3 +190,4 @@ html { scroll-padding-top: 84px; }
 .hero .intro.letter p.sign { align-self: flex-end; font-size: clamp(25px, 2.8vw, 30px); color: var(--accent); }
 /* Marck Script dessine l'apostrophe par-dessus la lettre précédente (« c'est » se lit « ćest ») : on lui rend sa place. */
 .ap { margin: 0 .06em 0 .2em; }
+.sep { width: 100%; margin: 0; border: 0; border-top: 1px solid color-mix(in srgb, var(--text) 16%, transparent); }
