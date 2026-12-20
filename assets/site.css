@@ -192,3 +192,11 @@ html { scroll-padding-top: 84px; }
 .ap { margin: 0 .06em 0 .2em; }
 .sep { width: 100%; margin: 0; border: 0; border-top: 1px solid color-mix(in srgb, var(--text) 16%, transparent); }
 .step.solo { grid-template-columns: minmax(0, 1fr); } .step.solo p + p { margin-top: 10px; }
+/* Bas de page allégé : une ligne discrète de liens, sans cadre */
+.foot { background: none; border: 0; box-shadow: none; border-radius: 0; padding: 18px 0 8px; border-top: 1px solid color-mix(in srgb, var(--text) 12%, transparent); justify-content: center; font-size: 14px; }
+.foot nav { gap: 6px 0; justify-content: center; }
+.foot nav a { color: var(--faint); text-decoration: none; }
+.foot nav a:hover { color: var(--text); text-decoration: underline; }
+.foot nav a + a::before { content: "·"; margin: 0 10px; color: var(--faint); display: inline-block; text-decoration: none; }
+/* Sur téléphone, pas de point séparateur (il se retrouverait en début de ligne) : un simple espacement */
+@media (max-width: 600px) { .foot nav { gap: 8px 18px; } .foot nav a + a::before { content: none; } }
