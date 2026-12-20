@@ -245,3 +245,5 @@ details.acc .acc-body { padding: 0 2px 18px; }
 .top .menu a { font-size: 18px; }
 html { scroll-padding-top: 92px; }
 .toc { top: 100px; max-height: calc(100vh - 116px); }
+/* Chapeau sous le titre d'une page : lisible (était 15 px gris pâle) */
+.content h1 + .meta { font-size: 18px; line-height: 1.55; color: var(--muted); }
