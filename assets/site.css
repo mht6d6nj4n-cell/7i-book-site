@@ -235,3 +235,13 @@ details.acc .acc-body { padding: 0 2px 18px; }
   .toc-mobile .sub { display: flex; flex-direction: column; margin: 0 0 6px 4px; padding-left: 10px; border-left: 2px solid color-mix(in srgb, var(--accent) 35%, transparent); }
   .toc-mobile .sub a { color: var(--muted); padding: 5px 0; }
 }
+/* Moins de vide sous l'en-tête (24 px au lieu de 64), logo et menu agrandis d'environ 15 % */
+.top + main { margin-top: -40px; }
+.top { padding-top: 10px; padding-bottom: 10px; }
+.top .brand img { height: 39px; }
+.top .langs { font-size: 15px; }
+.menu-btn { width: 48px; height: 48px; }
+.menu-btn svg { width: 26px; height: 26px; }
+.top .menu a { font-size: 18px; }
+html { scroll-padding-top: 92px; }
+.toc { top: 100px; max-height: calc(100vh - 116px); }
