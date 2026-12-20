@@ -167,3 +167,10 @@ html { scroll-padding-top: 84px; }
 /* Lisibilité au-dessus des captures : en-tête et menu plus opaques que le verre ordinaire */
 .top { background: color-mix(in srgb, var(--bg) 82%, transparent); }
 @media (max-width: 760px) { .top .menu { background: color-mix(in srgb, var(--bg) 96%, transparent); } }
+/* En-tête collé au bord haut de l'écran, sans marge ; menu du téléphone un peu plus transparent */
+.wrap { padding-top: 0; }
+.top { top: 0; border-top: 0; border-radius: 0 0 22px 22px; }
+@media (max-width: 760px) { .top .menu { background: color-mix(in srgb, var(--bg) 78%, transparent); -webkit-backdrop-filter: blur(28px) saturate(160%); backdrop-filter: blur(28px) saturate(160%); } }
+/* En-tête pleine largeur : rien ne défile sur ses côtés ; le contenu reste aligné sur la colonne du site */
+.top { margin-inline: calc(50% - 50vw); padding-left: max(16px, calc(50vw - 520px)); padding-right: max(10px, calc(50vw - 530px)); border-radius: 0; border-inline: 0; }
+@media (max-width: 760px) { .top .menu { right: 10px; } }
