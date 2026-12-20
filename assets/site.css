@@ -1,4 +1,11 @@
 /* Site public 7i-book.net : même langage que l'onboarding de l'app (fond teinté, taches floues, verre). */
+/* Marck Script, hébergée sur le site (licence OFL : assets/fonts/marck-script-OFL.txt) ; aucune requête vers Google. */
+@font-face { font-family: 'Marck Script'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url(fonts/marck-script-cyrillic-400-normal.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Marck Script'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url(fonts/marck-script-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Marck Script'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url(fonts/marck-script-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 :root {
   --bg: #EEF4FC; --text: #1B1F24; --muted: #4A525D; --faint: #5A626D; --accent: #1C74C9; --accent-2: #7B61C9;
   --glass: rgba(255,255,255,.6); --glass-edge: rgba(255,255,255,.85); --ink: rgba(27,31,36,.92); --on-ink: #FFFFFF;
@@ -176,3 +183,9 @@ html { scroll-padding-top: 84px; }
 @media (max-width: 760px) { .top .menu { right: 10px; } }
 /* Téléphone : les boutons de l'accueil prennent toute la largeur, l'un sous l'autre, au lieu de deux largeurs différentes */
 @media (max-width: 560px) { .hero .actions { align-self: stretch; flex-direction: column; } .hero .actions a { width: 100%; } }
+
+/* Le mot d'introduction de Nico, en écriture manuscrite (pas de gras : la police n'en a pas) */
+.hero .intro p { font-family: 'Marck Script', cursive; font-size: clamp(23px, 2.6vw, 27px); line-height: 1.45; color: var(--text); max-width: 700px; }
+.hero .intro p.strong { font-weight: 400; font-size: clamp(27px, 3.2vw, 33px); color: var(--accent); }
+/* Marck Script dessine l'apostrophe par-dessus la lettre précédente (« c'est » se lit « ćest ») : on lui rend sa place. */
+.ap { margin: 0 .06em 0 .2em; }
