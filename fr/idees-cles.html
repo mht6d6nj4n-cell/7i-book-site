@@ -10,7 +10,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/marck-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=4206183e">
+<link rel="stylesheet" href="../assets/site.css?v=c157e9a6">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -43,6 +43,19 @@
   <article class="content glass">
     <h1>Les deux concepts clés : la personne et l’événement</h1>
     <p class="meta">FamilyDNA ne range pas des fiches remplies de cases : il relie des personnes par ce qui leur est arrivé. Tout repose sur deux éléments, la personne et l’événement.</p>
+    <details class="toc-mobile glass">
+      <summary>Dans ce chapitre</summary>
+      <a href="idees-cles.html" aria-current="page">Les deux concepts clés</a>
+      <div class="sub">
+        <a href="#personne">La personne</a>
+        <a href="#evenement">L’événement</a>
+        <a href="#roles">Chacun y tient un rôle</a>
+        <a href="#bio">Une suite d’événements</a>
+        <a href="#lieux">Les lieux sur une carte</a>
+        <a href="#incomplet">Pas besoin de tout savoir</a>
+      </div>
+      <a href="premiers-pas.html">Premiers pas</a>
+    </details>
     <p class="note">Les captures de ce chapitre sont en anglais. L’app existe aussi en français et en russe.</p>
 
     <section class="sec wide" id="personne">
@@ -121,6 +134,13 @@
   top.querySelectorAll('.menu a').forEach((a) => a.addEventListener('click', () => set(false)));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
   document.addEventListener('click', (e) => { if (!top.contains(e.target)) set(false); });
+  // Un lien vers une section repliée (aide.html#messagerie) l'ouvre, puis la montre.
+  const reveal = () => {
+    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const d = el && el.closest('details');
+    if (d && !d.open) { d.open = true; el.scrollIntoView(); }
+  };
+  reveal(); addEventListener('hashchange', reveal);
 })();
 </script>
 </body>

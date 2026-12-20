@@ -10,7 +10,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/marck-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=4206183e">
+<link rel="stylesheet" href="../assets/site.css?v=c157e9a6">
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -51,6 +51,13 @@
   top.querySelectorAll('.menu a').forEach((a) => a.addEventListener('click', () => set(false)));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
   document.addEventListener('click', (e) => { if (!top.contains(e.target)) set(false); });
+  // Un lien vers une section repliée (aide.html#messagerie) l'ouvre, puis la montre.
+  const reveal = () => {
+    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const d = el && el.closest('details');
+    if (d && !d.open) { d.open = true; el.scrollIntoView(); }
+  };
+  reveal(); addEventListener('hashchange', reveal);
 })();
 </script>
 </body>
