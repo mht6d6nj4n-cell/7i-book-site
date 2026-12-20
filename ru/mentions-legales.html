@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Правовая информация — FamilyDNA</title>
+<meta name="description" content="Издатель и хостинг сайта 7i-book.net.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/marck-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=b18e3de8">
+</head>
+<body>
+<a class="skip" href="#contenu">К содержанию</a>
+<div class="wrap">
+<header class="top glass">
+  <a class="brand" href="index.html" aria-label="FamilyDNA">
+    <picture><source srcset="../assets/logo-fond-sombre.svg" media="(prefers-color-scheme: dark)"><img src="../assets/logo-fond-clair.svg" alt="FamilyDNA" height="39"></picture>
+  </a>
+  <span class="langs" aria-label="Язык"><a href="../fr/mentions-legales.html" hreflang="fr" lang="fr">FR</a><a href="../ru/mentions-legales.html" hreflang="ru" lang="ru" aria-current="true">RU</a></span>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Меню">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+  </button>
+  <nav id="menu" class="menu" aria-label="Меню"><a href="index.html">Главная</a><a href="idees-cles.html">Руководство</a><a href="aide.html">Помощь</a></nav>
+</header>
+<main id="contenu">
+<div class="page">
+  <article class="content glass">
+    <h1>Правовая информация</h1>
+    <h2>Издатель</h2>
+    <p>Сайт издаётся частным лицом на непрофессиональной основе. В соответствии со статьёй 1-1, II французского закона о доверии в цифровой экономике (LCEN) его личность сообщена хостинг-провайдеру.</p>
+    <p>Контакт: <a href="mailto:help@7i-book.net">help@7i-book.net</a></p>
+    <h2>Хостинг</h2>
+    <p>OVH SAS<br>2 rue Kellermann, 59100 Roubaix, France<br>Телефон: +33 9 72 10 10 07</p>
+    <h2>Персональные данные</h2>
+    <p>Этот информационный сайт не использует cookie и не ведёт статистику посещений. О приложении FamilyDNA см. <a href="confidentialite.html">уведомление о конфиденциальности</a>.</p>
+    <p class="meta">Это перевод; в случае сомнений действует французская версия.</p>
+  </article>
+</div>
+</main>
+<footer class="foot">
+  <nav aria-label="Правовая информация"><a href="charte.html">Устав</a><a href="confidentialite.html">Конфиденциальность</a><a href="mentions-legales.html">Правовая информация</a><a href="mailto:help@7i-book.net">help@7i-book.net</a></nav>
+</footer>
+</div>
+<script>
+(() => {
+  const top = document.querySelector('.top'), btn = top.querySelector('.menu-btn');
+  const set = (open) => { top.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', () => set(!top.classList.contains('open')));
+  top.querySelectorAll('.menu a').forEach((a) => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+  document.addEventListener('click', (e) => { if (!top.contains(e.target)) set(false); });
+  // Un lien vers une section repliée (aide.html#messagerie) l'ouvre, puis la montre.
+  const reveal = () => {
+    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const d = el && el.closest('details');
+    if (d && !d.open) { d.open = true; el.scrollIntoView(); }
+  };
+  reveal(); addEventListener('hashchange', reveal);
+})();
+</script>
+</body>
+</html>
