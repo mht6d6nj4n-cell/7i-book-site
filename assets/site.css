@@ -184,8 +184,9 @@ html { scroll-padding-top: 84px; }
 /* Téléphone : les boutons de l'accueil prennent toute la largeur, l'un sous l'autre, au lieu de deux largeurs différentes */
 @media (max-width: 560px) { .hero .actions { align-self: stretch; flex-direction: column; } .hero .actions a { width: 100%; } }
 
-/* Le mot d'introduction de Nico, en écriture manuscrite (pas de gras : la police n'en a pas) */
-.hero .intro p { font-family: 'Marck Script', cursive; font-size: clamp(23px, 2.6vw, 27px); line-height: 1.45; color: var(--text); max-width: 700px; }
-.hero .intro p.strong { font-weight: 400; font-size: clamp(27px, 3.2vw, 33px); color: var(--accent); }
+/* Le premier paragraphe du mot de Nico, en écriture manuscrite, signé ; la suite garde la police normale */
+.hero .intro.letter { display: flex; flex-direction: column; gap: 6px; max-width: 700px; }
+.hero .intro.letter p { font-family: 'Marck Script', cursive; font-size: clamp(23px, 2.6vw, 27px); line-height: 1.45; color: var(--text); }
+.hero .intro.letter p.sign { align-self: flex-end; font-size: clamp(25px, 2.8vw, 30px); color: var(--accent); }
 /* Marck Script dessine l'apostrophe par-dessus la lettre précédente (« c'est » se lit « ćest ») : on lui rend sa place. */
 .ap { margin: 0 .06em 0 .2em; }
