@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The FamilyDNA charter — FamilyDNA</title>
+<meta name="description" content="The FamilyDNA charter">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/marck-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=e1d96cec">
+</head>
+<body>
+<a class="skip" href="#contenu">Skip to content</a>
+<div class="wrap">
+<header class="top glass">
+  <a class="brand" href="index.html" aria-label="FamilyDNA">
+    <picture><source srcset="../assets/logo-fond-sombre.svg" media="(prefers-color-scheme: dark)"><img src="../assets/logo-fond-clair.svg" alt="FamilyDNA" height="39"></picture>
+  </a>
+  <span class="langs" aria-label="Language"><a href="../fr/charte.html" hreflang="fr" lang="fr">FR</a><a href="../en/charte.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="../ru/charte.html" hreflang="ru" lang="ru">RU</a></span>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+  </button>
+  <nav id="menu" class="menu" aria-label="Menu"><a href="index.html">Home</a><a href="idees-cles.html">Guide</a><a href="aide.html">Help</a></nav>
+</header>
+<main id="contenu">
+<div class="page">
+<article class="content glass">
+<h1>The FamilyDNA charter</h1>
+<p class="meta">Version 0.1</p><p class="draft">Draft text, not yet reviewed by a lawyer.</p>
+<p>FamilyDNA keeps a family's memory: people, moments, memories, told by those who lived them. It is not a social network: nothing in it is public, nothing is sold. It is not a genealogy site: it keeps what the family knows about itself.</p>
+<p>This charter says how we live together in it. By creating your passkey, you accept it.</p>
+<h2>1. One archive, one family</h2>
+<ul><li>You join <b>one</b> archive: that of the family who invited you. What you write there stays in that archive.</li><li>In this version, <b>every member of the archive can read what it holds</b>, except what each person has chosen to keep to themselves (your contact details, for example) and sensitive information, which is private by default.</li><li>So write knowing that your family will read you: your parents, your cousins, perhaps relatives you hardly know.</li></ul>
+<h2>2. You talk about others: do it with care</h2>
+<p>A family archive inevitably talks about people who did not choose to be in it: living people without an account, children, the dead.</p>
+<ul><li><b>What you know, not what you assume.</b> A guess is written as a guess.</li><li><b>No secret that is not yours.</b> Health, origins, adoption, religion, private life, conflicts: write none of this about someone else without their consent, or that of their relatives if they are no longer here.</li><li><b>Children</b>: no photo or detail that could embarrass them later.</li><li><b>Other people's contact details</b> (phone, address) are not entered on their behalf: everyone chooses what they show.</li></ul>
+<h2>3. We answer each other; we do not rewrite each other</h2>
+<ul><li>Your memory is yours; someone else's is theirs. If you remember it differently, <b>reply</b>: both versions stay side by side.</li><li>Changes are <b>remembered</b>: a corrected fact keeps a trace of what it was.</li><li>A removal can be <b>undone</b>: nothing is erased in a fit of anger.</li></ul>
+<h2>4. When we disagree</h2>
+<ul><li>You can ask the author to <b>correct</b> what concerns you, or <b>dispute</b> a piece of content.</li><li>If the disagreement persists, <b>moderation</b> opens. Someone who is party to the conflict does not settle it.</li><li>The administrator can suspend an account that does not respect this charter. What they do is recorded.</li></ul>
+<h2>5. Inviting someone</h2>
+<ul><li>Invite only <b>people you know</b>, from their page. You vouch that the link reaches the right person.</li><li>If an <b>agreed word</b> is required, pass it on <b>through another channel</b> than the link (in person, by phone), never in the same message.</li><li>No accounts for <b>under-18s</b>.</li></ul>
+<h2>6. Your passkey</h2>
+<ul><li>You sign in with a <b>passkey</b>: your phone's Face ID, fingerprint or code. Your face or fingerprint <b>never leave your phone</b>: FamilyDNA never receives them.</li><li>Do not hand your unlocked device to someone you would not trust with the archive.</li></ul>
+<h2>7. What FamilyDNA commits to</h2>
+<ul><li>Sell nothing, show nothing outside your family, run no advertising.</li><li>Not read your content in order to administer: the administrator sees accounts, not what you write.</li><li>Tell you clearly which data is processed and why: see the <b>privacy notice</b>.</li><li>Let you know before changing this charter in substance; you will then need to accept it again.</li></ul>
+<hr>
+<p><i>Version 0.1. This is a translation; in case of doubt, the French version prevails.</i></p>
+</article>
+</div>
+</main>
+<footer class="foot">
+  <nav aria-label="Legal notice"><a href="charte.html">Charter</a><a href="confidentialite.html">Privacy</a><a href="mentions-legales.html">Legal notice</a><a href="mailto:help@7i-book.net">help@7i-book.net</a></nav>
+</footer>
+</div>
+<script>
+(() => {
+  const top = document.querySelector('.top'), btn = top.querySelector('.menu-btn');
+  const set = (open) => { top.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', () => set(!top.classList.contains('open')));
+  top.querySelectorAll('.menu a').forEach((a) => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+  document.addEventListener('click', (e) => { if (!top.contains(e.target)) set(false); });
+  // Un lien vers une section repliée (aide.html#messagerie) l'ouvre, puis la montre.
+  const reveal = () => {
+    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const d = el && el.closest('details');
+    if (d && !d.open) { d.open = true; el.scrollIntoView(); }
+  };
+  reveal(); addEventListener('hashchange', reveal);
+})();
+</script>
+</body>
+</html>

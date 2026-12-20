@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inviting a relative — FamilyDNA</title>
+<meta name="description" content="Inviting a relative into your family’s archive: who can be invited, passing on the link, what you learn afterwards.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/marck-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=e1d96cec">
+</head>
+<body>
+<a class="skip" href="#contenu">Skip to content</a>
+<div class="wrap">
+<header class="top glass">
+  <a class="brand" href="index.html" aria-label="FamilyDNA">
+    <picture><source srcset="../assets/logo-fond-sombre.svg" media="(prefers-color-scheme: dark)"><img src="../assets/logo-fond-clair.svg" alt="FamilyDNA" height="39"></picture>
+  </a>
+  <span class="langs" aria-label="Language"><a href="../fr/inviter.html" hreflang="fr" lang="fr">FR</a><a href="../en/inviter.html" hreflang="en" lang="en" aria-current="true">EN</a><a href="../ru/inviter.html" hreflang="ru" lang="ru">RU</a></span>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>
+  </button>
+  <nav id="menu" class="menu" aria-label="Menu"><a href="index.html">Home</a><a href="idees-cles.html" aria-current="page">Guide</a><a href="aide.html">Help</a></nav>
+</header>
+<main id="contenu">
+<div class="page">
+  <nav class="toc glass" aria-label="Guide chapters">
+    <b>Guide</b>
+    <a href="idees-cles.html">The two key concepts</a>
+    <a href="premiers-pas.html">Getting started</a>
+    <a href="inviter.html" aria-current="page">Inviting a relative</a>
+    <div class="sub">
+      <a href="#qui">Who can be invited</a>
+      <a href="#comment">How to invite</a>
+      <a href="#ensuite">What you learn afterwards</a>
+    </div>
+    <a href="qui-voit-quoi.html">Who sees what, and disagreements</a>
+  </nav>
+  <article class="content glass">
+    <h1>Inviting a relative</h1>
+    <p class="meta">FamilyDNA grows from one invitation to the next. Every member can bring in a relative whose page already exists in the family: you choose who to invite, and you pass on the link.</p>
+<details class="toc-mobile glass">
+<summary>In this chapter</summary>
+    <a href="idees-cles.html">The two key concepts</a>
+    <a href="premiers-pas.html">Getting started</a>
+    <a href="inviter.html" aria-current="page">Inviting a relative</a>
+    <div class="sub">
+      <a href="#qui">Who can be invited</a>
+      <a href="#comment">How to invite</a>
+      <a href="#ensuite">What you learn afterwards</a>
+    </div>
+    <a href="qui-voit-quoi.html">Who sees what, and disagreements</a>
+</details>
+
+    <section class="sec wide" id="qui">
+      <div>
+        <h2>Who can be invited</h2>
+        <p class="lead2">A living person who already has a page in the family, and whom you know.</p>
+        <p>If they don’t have a page yet, add them to the tree first.</p>
+        <p>Only invite people you know: you are responsible for making sure the link reaches the right person. There are no accounts for anyone under 18.</p>
+      </div>
+    </section>
+
+    <section class="sec wide" id="comment">
+      <div>
+        <h2>How to invite</h2>
+        <p class="lead2">Open the person’s page and tap “Invite”: the app guides you step by step.</p>
+        <p>The app sends nothing itself: it creates an invitation link in the person’s name, which you pass on the way you usually contact them (message, email, WhatsApp…).</p>
+        <p>Let them know beforehand: an unexpected link looks like a scam. Tell them to open it in Safari or Chrome, without waiting: the link is only valid for a few days. If they need help with the next steps, send them the <a href="premiers-pas.html">Getting started</a> page.</p>
+      </div>
+    </section>
+
+    <section class="sec wide" id="ensuite">
+      <div>
+        <h2>What you learn afterwards</h2>
+        <p class="lead2">You receive one notification, and only one.</p>
+        <ul>
+          <li><b>“… joined the family”</b>: the person has entered the archive. They are now a member.</li>
+          <li><b>“Your invitation to … did not go through”</b>: in every other case.</li>
+        </ul>
+        <p>The reason is never given. That is intentional: no one should have to justify saying no. If you think it was a simple mistake, talk to the person: you can send them a new link from their page.</p>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Neighbouring chapters">
+      <a href="premiers-pas.html"><small>‹ Previous</small>Getting started</a>
+      <a class="next" href="qui-voit-quoi.html"><small>Next ›</small>Who sees what</a>
+    </nav>
+  </article>
+</div>
+</main>
+<footer class="foot">
+  <nav aria-label="Legal notice"><a href="charte.html">Charter</a><a href="confidentialite.html">Privacy</a><a href="mentions-legales.html">Legal notice</a><a href="mailto:help@7i-book.net">help@7i-book.net</a></nav>
+</footer>
+</div>
+<script>
+(() => {
+  const top = document.querySelector('.top'), btn = top.querySelector('.menu-btn');
+  const set = (open) => { top.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', () => set(!top.classList.contains('open')));
+  top.querySelectorAll('.menu a').forEach((a) => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+  document.addEventListener('click', (e) => { if (!top.contains(e.target)) set(false); });
+  // Un lien vers une section repliée (aide.html#messagerie) l'ouvre, puis la montre.
+  const reveal = () => {
+    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const d = el && el.closest('details');
+    if (d && !d.open) { d.open = true; el.scrollIntoView(); }
+  };
+  reveal(); addEventListener('hashchange', reveal);
+})();
+</script>
+</body>
+</html>

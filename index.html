@@ -7,10 +7,10 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <script>
-  const have = ["fr","ru"];
+  const have = ["fr","en","ru"];
   const want = (navigator.languages || [navigator.language || '']).map((l) => l.slice(0, 2).toLowerCase()).find((l) => have.includes(l));
   location.replace((want || "fr") + '/index.html');
 </script>
 </head>
-<body><p><a href="fr/index.html" hreflang="fr">FR</a> · <a href="ru/index.html" hreflang="ru">RU</a></p></body>
+<body><p><a href="fr/index.html" hreflang="fr">FR</a> · <a href="en/index.html" hreflang="en">EN</a> · <a href="ru/index.html" hreflang="ru">RU</a></p></body>
 </html>
