@@ -174,3 +174,5 @@ html { scroll-padding-top: 84px; }
 /* En-tête pleine largeur : rien ne défile sur ses côtés ; le contenu reste aligné sur la colonne du site */
 .top { margin-inline: calc(50% - 50vw); padding-left: max(16px, calc(50vw - 520px)); padding-right: max(10px, calc(50vw - 530px)); border-radius: 0; border-inline: 0; }
 @media (max-width: 760px) { .top .menu { right: 10px; } }
+/* Téléphone : les boutons de l'accueil prennent toute la largeur, l'un sous l'autre, au lieu de deux largeurs différentes */
+@media (max-width: 560px) { .hero .actions { align-self: stretch; flex-direction: column; } .hero .actions a { width: 100%; } }
