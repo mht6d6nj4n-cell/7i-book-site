@@ -185,6 +185,11 @@ html { scroll-padding-top: 84px; }
 @media (max-width: 560px) { .hero .actions { align-self: stretch; flex-direction: column; } .hero .actions a { width: 100%; } }
 
 /* Le premier paragraphe du mot de Nico, en écriture manuscrite, signé ; la suite garde la police normale */
+/* Vidéo du voyage dans le temps, en tête de l'accueil (assets/video/, 600 × 748, muette, en boucle). */
+.hero-video { position: relative; margin: 0; width: min(100%, 380px); }
+.hero-video video { display: block; width: 100%; height: auto; border-radius: 18px; background: #03050b; box-shadow: 0 2px 6px rgba(0,0,0,.12), 0 10px 24px rgba(16,24,40,.14); }
+.video-toggle { position: absolute; right: 10px; bottom: 10px; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.25); border-radius: 50%; background: rgba(3,5,11,.55); color: #fff; font-size: 14px; line-height: 1; cursor: pointer; }
+.video-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .hero .intro.letter { display: flex; flex-direction: column; gap: 6px; max-width: 700px; }
 .hero .intro.letter p { font-family: 'Marck Script', cursive; font-size: clamp(23px, 2.6vw, 27px); line-height: 1.45; color: var(--text); }
 .hero .intro.letter p.sign { align-self: flex-end; font-size: clamp(25px, 2.8vw, 30px); color: var(--accent); }

@@ -12,4 +12,14 @@
     if (d && !d.open) { d.open = true; el.scrollIntoView(); }
   };
   reveal(); addEventListener('hashchange', reveal);
+  // Vidéo de l'accueil : lancée seulement si l'on n'a pas demandé moins d'animations ; un bouton la met en pause.
+  document.querySelectorAll('.hero-video').forEach((f) => {
+    const v = f.querySelector('video'), b = f.querySelector('.video-toggle');
+    const show = (playing) => { b.textContent = playing ? '❚❚' : '▶'; b.setAttribute('aria-label', playing ? b.dataset.pause : b.dataset.play); };
+    b.addEventListener('click', () => { if (v.paused) v.play(); else v.pause(); });
+    v.addEventListener('play', () => show(true));
+    v.addEventListener('pause', () => show(false));
+    show(false); b.hidden = false;
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(() => show(false));
+  });
 })();
